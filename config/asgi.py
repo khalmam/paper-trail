@@ -14,6 +14,8 @@ from starlette.routing import Mount, Route
 from mcp_server.app import build_mcp
 from mcp_server.middleware import BearerTokenMiddleware
 
+import utils.transport
+import utils.session
 mcp = build_mcp()
 sdk_app = mcp.streamable_http_app()  # serves at /mcp by default
 
